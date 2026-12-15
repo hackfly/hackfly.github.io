@@ -426,6 +426,7 @@ td:first-child { color: var(--text); font-weight: 600; }
 .support-contact { margin-top: 30px; }
 .support-contact > div { flex: 1 1 380px; }
 .support-contact .btn { flex: none; }
+.prose kbd { white-space: normal; }
 
 /* ---------- responsive ---------- */
 @media (max-width: 960px) {
