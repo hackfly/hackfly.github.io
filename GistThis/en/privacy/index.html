@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>GistThis Privacy Policy – Robotic Jam</title>
+<meta name="description" content="What GistThis keeps, what it never collects, and where video text goes to make a gist. No account, no ads, no tracking.">
+<link rel="canonical" href="https://roboticjam.com/GistThis/en/privacy/">
+<meta name="theme-color" content="#061214" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#faf6ed" media="(prefers-color-scheme: light)">
+<link rel="icon" type="image/svg+xml" href="/GistThis/img/icon.svg">
+<link rel="apple-touch-icon" href="/GistThis/img/apple-touch-icon.png">
+<meta property="og:title" content="GistThis Privacy Policy">
+<meta property="og:description" content="No account, no ads, no tracking. What GistThis keeps and why.">
+<meta property="og:image" content="https://roboticjam.com/GistThis/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/GistThis/gt.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar">
+  <div class="wrap">
+    <a class="brand" href="/GistThis/"><img src="/GistThis/img/icon-256.png" alt="" width="30" height="30">GistThis <span class="by">by Robotic Jam</span></a>
+    <nav aria-label="GistThis">
+      <a href="/GistThis/en/privacy/" aria-current="page">Privacy</a>
+      <a href="/GistThis/en/terms/">Terms</a>
+      <a href="/GistThis/support/">Support</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+  <div class="doc-hero">
+    <p class="eyebrow">Legal</p>
+    <h1>Privacy Policy</h1>
+    <p class="lede">GistThis has no accounts, no ads and no tracking. It knows you by an anonymous ID, keeps only what it needs to run your credits, and never learns which videos you gist.</p>
+    <p class="meta-line">Robotic Jam LLC · Effective December 15, 2026</p>
+  </div>
+
+  <div class="doc">
+    <nav class="toc" aria-label="On this page">
+      <b>On this page</b>
+      <ol>
+        <li><a href="#glance">At a glance</a></li>
+        <li><a href="#who">Who we are</a></li>
+        <li><a href="#keep">What our server keeps</a></li>
+        <li><a href="#gist">Making a gist</a></li>
+        <li><a href="#own-key">Your own API key</a></li>
+        <li><a href="#youtube">YouTube and Safari</a></li>
+        <li><a href="#library">Your library and iCloud</a></li>
+        <li><a href="#purchases">Purchases</a></li>
+        <li><a href="#never">What we never do</a></li>
+        <li><a href="#providers">Service providers</a></li>
+        <li><a href="#choices">Your choices and rights</a></li>
+        <li><a href="#children">Children</a></li>
+        <li><a href="#changes">Changes and contact</a></li>
+      </ol>
+    </nav>
+
+    <article class="prose">
+      <section class="glance" id="glance" aria-labelledby="glance-title">
+        <h2 id="glance-title">At a glance</h2>
+        <div class="cols">
+          <div class="yes">
+            <h3>What we keep</h3>
+            <ul>
+              <li>An anonymous ID, made from a one-way hash</li>
+              <li>Your credit balance and a ledger of credits added and used</li>
+              <li>Records of your App Store purchases</li>
+              <li>Daily usage counts by type (for example, &ldquo;3 quick gists&rdquo;)</li>
+            </ul>
+          </div>
+          <div class="no">
+            <h3>What we never collect</h3>
+            <ul>
+              <li>Your name, email, phone number or Apple Account details</li>
+              <li>Which videos you gist, or the text of any gist</li>
+              <li>Your saved library or your questions</li>
+              <li>Advertising, analytics or tracking data of any kind</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <h2 id="who">Who we are</h2>
+      <p>GistThis is made by Robotic Jam LLC, a small independent studio in Texas (&ldquo;we&rdquo;, &ldquo;us&rdquo;). This policy covers the GistThis apps for iPhone, iPad and Mac, their share and Safari extensions, and the GistThis server at api.gistthis.app. Questions go to <a href="mailto:info@roboticjam.com">info@roboticjam.com</a>.</p>
+
+      <h2 id="keep">What our server keeps</h2>
+      <p>You never create an account. Instead, the app makes an <strong>anonymous ID</strong>: a one-way SHA-256 hash of the identifier iCloud gives this app for your iCloud account, so your credits follow you to your other devices. If iCloud is off, the app uses a random ID stored only on that device instead. We can&rsquo;t turn either back into your Apple Account, name or email.</p>
+      <p>Against that ID, our server keeps:</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th scope="col">What</th><th scope="col">Why</th></tr></thead>
+          <tbody>
+            <tr><td>Credit ledger</td><td>Your balance, plus each credit grant (starter credits, packs, Plus) and each charge, with its time and a gist ID. The gist ID is a one-way hash of the gist&rsquo;s contents, so it ties free follow-ups to the right gist without telling us which video it was.</td></tr>
+            <tr><td>Purchase records</td><td>Transaction IDs, product, dates and status (renewed, expired, refunded) for your in-app purchases, as Apple reports them, so we can add credits, restore purchases and honour refunds.</td></tr>
+            <tr><td>Daily usage counts</td><td>How many gists of each type and follow-ups you used on a day, the credits spent and the AI processing size. This powers Purchase History in the app, fair-use limits and our cost tracking. It never says which video.</td></tr>
+            <tr><td>App integrity data</td><td>If enabled, Apple&rsquo;s App Attest and DeviceCheck let us confirm that requests come from a genuine copy of GistThis and that starter credits are given once per device. We keep an App Attest key identifier and counter; these are Apple-issued and don&rsquo;t identify you.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Our hosting provider necessarily sees your IP address to deliver each request. We don&rsquo;t log or store IP addresses ourselves. Short-lived counters (a couple of minutes) enforce rate limits.</p>
+
+      <h2 id="gist">Making a gist</h2>
+      <p>When you ask for a gist using credits, the app sends the following <strong>through our server to Anthropic&rsquo;s Claude API</strong>, which writes the gist and streams it back to you:</p>
+      <ul>
+        <li>the video&rsquo;s transcript (captions), title, channel name, length and description;</li>
+        <li>a few of the video&rsquo;s top public comments, without author names, to inform the &ldquo;Worth watching?&rdquo; verdict;</li>
+        <li>any follow-up questions you ask about that gist, with the conversation so far.</li>
+      </ul>
+      <p>Our server passes this through to count credits and does not store it. Anthropic processes it as our service provider under its <a href="https://www.anthropic.com/legal/commercial-terms" rel="noopener">Commercial Terms of Service</a> and <a href="https://www.anthropic.com/legal/privacy" rel="noopener">Privacy Policy</a>. Please don&rsquo;t type personal information into follow-up questions that you wouldn&rsquo;t want processed this way.</p>
+
+      <h2 id="own-key">Your own API key</h2>
+      <p>If you unlock &ldquo;Use Your Own Key&rdquo; and add an Anthropic API key, the key is stored only in your device&rsquo;s Keychain, and gists and follow-ups go <strong>straight from your device to Anthropic</strong>. Nothing passes through our server, no credits are counted, and your use is governed by your own agreement with Anthropic.</p>
+
+      <h2 id="youtube">YouTube and Safari</h2>
+      <p>The app fetches a video&rsquo;s details, captions and top comments directly from YouTube on your device, much as a browser does when you open the video. YouTube receives those requests under <a href="https://policies.google.com/privacy" rel="noopener">Google&rsquo;s Privacy Policy</a>. Opening a timestamp or &ldquo;Open on YouTube&rdquo; takes you to YouTube.</p>
+      <p>The optional Safari extension only acts when you use it: it passes the video link you choose to the app. Its <strong>Save to Watch Later</strong> feature uses your own YouTube sign-in inside Safari to add the video to your Watch Later list. It sends nothing to us, and we never see your YouTube account.</p>
+
+      <h2 id="library">Your library and iCloud</h2>
+      <p>Gists you save, with their follow-up conversations, are stored on your device and synced between your devices through your <strong>private iCloud database</strong>, which we can&rsquo;t access. Unsaved gists are kept in memory only and disappear when the app quits. Deleting a gist in the app deletes it from your devices and iCloud.</p>
+
+      <h2 id="purchases">Purchases</h2>
+      <p>Apple processes all payments. We never see your payment details, Apple Account or billing address. Apple sends us the transaction details listed above, along with an anonymous token derived from your app ID, so purchases are credited to the right balance.</p>
+
+      <h2 id="never">What we never do</h2>
+      <ul>
+        <li>No advertising, and no advertising or analytics SDKs in the app.</li>
+        <li>No tracking across other companies&rsquo; apps or websites, and no data brokers.</li>
+        <li>No selling or &ldquo;sharing&rdquo; of personal information, as those terms are used in US state privacy laws.</li>
+        <li>No use of your data to build a profile of you or your viewing.</li>
+      </ul>
+
+      <h2 id="providers">Service providers</h2>
+      <p>We use a small number of providers, each only to run GistThis:</p>
+      <ul>
+        <li><strong>Cloudflare</strong> hosts our server and its database.</li>
+        <li><strong>Anthropic</strong> provides the Claude models that write gists.</li>
+        <li><strong>Apple</strong> provides in-app purchases, iCloud sync and app integrity checks.</li>
+        <li>An <strong>email delivery service</strong> sends us a daily operating summary of totals, which may include shortened anonymous IDs.</li>
+      </ul>
+      <p>These providers may process data in the United States and other countries.</p>
+
+      <h2 id="choices">Your choices and rights</h2>
+      <ul>
+        <li>Delete saved gists in the app at any time; deleting the app removes its local data.</li>
+        <li>Turn off iCloud for GistThis in Settings to stop library sync (your credits then stay on that device).</li>
+        <li>Use your own API key to keep gist requests off our server entirely.</li>
+      </ul>
+      <p>Depending on where you live, you may have rights to know, access, correct or delete personal information, and to appeal a decision we make about your request. Because we hold no name or email, the simplest way for us to find your records is the Order ID from an Apple purchase receipt. Email <a href="mailto:info@roboticjam.com">info@roboticjam.com</a> and we&rsquo;ll respond within the time the law requires. We won&rsquo;t treat you differently for using these rights. Deleting your records removes your balance and any unused credits.</p>
+
+      <h2 id="children">Children</h2>
+      <p>GistThis is not directed to children under 13, and we don&rsquo;t knowingly collect personal information from them. If you believe a child has given us personal information, contact us and we&rsquo;ll delete it.</p>
+
+      <h2 id="changes">Changes and contact</h2>
+      <p>If we change this policy, we&rsquo;ll update the date at the top, and for significant changes we&rsquo;ll give notice in the app. Questions, requests or concerns: <a href="mailto:info@roboticjam.com">info@roboticjam.com</a>.</p>
+      <p>Robotic Jam LLC, Texas, United States.</p>
+    </article>
+  </div>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="top">
+      <a class="brand" href="/GistThis/"><img src="/GistThis/img/icon-256.png" alt="" width="30" height="30">GistThis</a>
+      <nav aria-label="GistThis links">
+        <a href="/GistThis/en/privacy/">Privacy Policy</a>
+        <a href="/GistThis/en/terms/">Terms of Use</a>
+        <a href="/GistThis/support/">Support</a>
+        <a href="/privacy.html">All Robotic Jam privacy policies</a>
+      </nav>
+    </div>
+    <p>&copy; 2026 Robotic Jam LLC</p>
+    <p class="tm">GistThis is an independent app and is not affiliated with, sponsored or endorsed by YouTube, Google or Anthropic. YouTube is a trademark of Google LLC. Claude is a trademark of Anthropic, PBC. Apple, iPhone, iPad, Mac, Safari and iCloud are trademarks of Apple Inc.</p>
+  </div>
+</footer>
+</body>
+</html>

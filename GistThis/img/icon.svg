@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    
+    <linearGradient id="tealBgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#09363D" />
+      <stop offset="60%" stop-color="#0B424B" />
+      <stop offset="100%" stop-color="#146B79" />
+    </linearGradient>
+
+    
+    <linearGradient id="edgeBevel" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.35" />
+      <stop offset="15%" stop-color="#FFFFFF" stop-opacity="0.15" />
+      <stop offset="85%" stop-color="#000000" stop-opacity="0.1" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.4" />
+    </linearGradient>
+
+    
+    <linearGradient id="innerRim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.2" />
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.05" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.15" />
+    </linearGradient>
+
+    
+    <linearGradient id="orangeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF7A15" />
+      <stop offset="100%" stop-color="#E64400" />
+    </linearGradient>
+
+    
+    <filter id="bubbleShadow" x="-10%" y="-10%" width="125%" height="125%">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#04181C" flood-opacity="0.25" />
+      <feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#04181C" flood-opacity="0.15" />
+    </filter>
+
+    
+    <filter id="iconShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#000000" flood-opacity="0.22" />
+    </filter>
+  </defs>
+
+  <g filter="url(#iconShadow)">
+    
+    <path d="M 120 28 C 30 28, 28 30, 28 120 L 28 392 C 28 482, 30 484, 120 484 L 392 484 C 482 484, 484 482, 484 392 L 484 120 C 484 30, 482 28, 392 28 Z" fill="url(#tealBgGrad)" />
+    
+    
+    <path d="M 120 28 C 30 28, 28 30, 28 120 L 28 392 C 28 482, 30 484, 120 484 L 392 484 C 482 484, 484 482, 484 392 L 484 120 C 484 30, 482 28, 392 28 Z" fill="none" stroke="url(#edgeBevel)" stroke-width="5" opacity="0.85" />
+          
+    <path d="M 121 31 C 32 31, 31 32, 31 121 L 31 391 C 31 480, 32 481, 121 481 L 391 481 C 480 481, 481 480, 481 391 L 481 121 C 481 32, 480 31, 391 31 Z" fill="none" stroke="url(#innerRim)" stroke-width="2" opacity="0.5" />
+  </g>
+
+  
+  
+  <!-- icon2: icon1 with the bubble and its contents scaled 0.85 about the bubble centre (256,277), moved up 4. -->
+  <g transform="translate(256 273) scale(0.85) translate(-256 -277)">
+  <g filter="url(#bubbleShadow)">
+    <path d="M 124 116 L 388 116 
+             C 426 116, 444 134, 444 172 
+             L 444 312 
+             C 444 350, 426 368, 388 368 
+             L 248 368 
+             L 172 432 
+             C 164 439, 153 434, 153 424 
+             L 153 368 
+             L 124 368 
+             C 86 368, 68 350, 68 312 
+             L 68 172 
+             C 68 134, 86 116, 124 116 Z" fill="#FAF6ED" />
+  </g>
+
+  
+  
+  <path d="M 142 195 L 218 238 C 225 242, 225 248, 218 252 L 142 295 C 134 299, 126 294, 126 285 L 126 205 C 126 196, 134 191, 142 195 Z" fill="url(#orangeGrad)" />
+
+  
+  <rect x="256" y="196" width="132" height="17" rx="8.5" fill="#0A363D" />
+  <rect x="256" y="236" width="132" height="17" rx="8.5" fill="#0A363D" />
+  <rect x="256" y="276" width="94" height="17" rx="8.5" fill="#0A363D" />
+  </g>
+</svg>
