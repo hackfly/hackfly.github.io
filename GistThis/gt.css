@@ -421,6 +421,11 @@ td:first-child { color: var(--text); font-weight: 600; }
 .prose .faq { max-width: none; margin: 0 0 8px; }
 .prose .faq summary { font-size: 1.02rem; }
 .prose .faq .a p, .prose .faq .a li { font-size: 15.5px; }
+.prose .faq + h2 { margin-top: 56px; }
+.prose .faq .a ol, .prose .faq .a ul { margin: 6px 0 12px; }
+.support-contact { margin-top: 30px; }
+.support-contact > div { flex: 1 1 380px; }
+.support-contact .btn { flex: none; }
 
 /* ---------- responsive ---------- */
 @media (max-width: 960px) {
