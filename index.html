@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <base href="/">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Robotic Jam &ndash; RunIntervals, BigSeconds, HexFold</title>
-<meta name="description" content="Robotic Jam: RunIntervals, a simple run/walk interval timer for iPhone and Apple Watch, plus BigSeconds and HexFold.">
+<title>Robotic Jam &ndash; RunIntervals, GistThis, BigSeconds, HexFold</title>
+<meta name="description" content="Robotic Jam: RunIntervals, a simple run/walk interval timer for iPhone and Apple Watch, plus GistThis, BigSeconds and HexFold.">
 <meta name="theme-color" content="#0a0f0d">
 <style>
 :root {
@@ -241,6 +241,8 @@ footer a:hover { color: var(--text); }
 .screenshots img, .screenshots video { max-width: 200px; height: auto; margin: 12px; border-radius: 12px; border: 1px solid var(--line); }
 .description { white-space: pre-line; margin: auto; width: 90%; max-width: 600px; color: var(--muted); }
 .mail svg { width: 44px; height: 44px; }
+.gt-icon { width: 168px; height: 168px; border-radius: 37px; box-shadow: 0 24px 60px #000a, 0 0 90px #146b7940; }
+.gt-grid { margin: 72px auto 0; max-width: 900px; text-align: left; }
 
 @media (max-width: 860px) {
     .ri-hero .wrap { display: block; min-height: 0; }
@@ -280,6 +282,7 @@ footer a:hover { color: var(--text); }
   <button class="tablinks" onclick="openTab(event, 'HexFold')" data-tip="A mobile puzzler on hexagonal tiles. Coming soon.">HexFold</button>
   <button class="tablinks" onclick="openTab(event, 'BigSeconds')" data-tip="A clock you can read from across the room, with voice alerts.">BigSeconds</button>
   <button class="tablinks" onclick="openTab(event, 'RunIntervals')" data-tip="Run/walk interval timer for iPhone and Apple Watch.">RunIntervals</button>
+  <button class="tablinks" onclick="openTab(event, 'GistThis')" data-tip="The gist of any YouTube video, with timestamps. iPhone, iPad and Mac. Coming soon.">GistThis</button>
 </div>
 
 <!-- ======================= Robotic Jam ======================= -->
@@ -584,6 +587,51 @@ footer a:hover { color: var(--text); }
   </footer>
 </div>
 
+<!-- ======================= GistThis ======================= -->
+<div id="GistThis" class="tabcontent">
+  <div class="wrap page">
+    <div class="splash">
+      <div class="left">
+        <h1>GistThis</h1>
+        <p>The gist of any YouTube video, before you press play. Share a video and a clear summary streams in, every point with a timestamp. For iPhone, iPad and Mac.</p>
+        <a class="btn" href="/GistThis/">Meet GistThis</a>
+        <p class="note" style="margin-top:10px">Coming soon to the App Store &middot; No account, no ads, no tracking</p>
+      </div>
+      <div class="right">
+        <picture><source type="image/webp" data-srcset="GistThis/img/icon-256.webp"><img class="gt-icon" data-src="GistThis/img/icon-256.png" width="168" height="168" alt="GistThis app icon: a cream speech bubble with an orange play button and lines of text, on a teal tile"></picture>
+      </div>
+    </div>
+
+    <div class="grid gt-grid">
+      <div class="feat">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6h14M5 11h14M5 16h9"/></svg>
+        <h3>Quick gist</h3>
+        <p>The bottom line and the points that matter, each with its timestamp. Readable in under a minute.</p>
+      </div>
+      <div class="feat">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h4"/></svg>
+        <h3>Detailed notes</h3>
+        <p>Section-by-section notes that keep the numbers, names and steps.</p>
+      </div>
+      <div class="feat">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 12s3.5-6.5 9.5-6.5S21.5 12 21.5 12s-3.5 6.5-9.5 6.5S2.5 12 2.5 12z"/><circle cx="12" cy="12" r="2.8"/></svg>
+        <h3>Worth watching?</h3>
+        <p>A straight verdict, Watch, Peek, Skim or Skip, before you spend the evening on it.</p>
+      </div>
+    </div>
+  </div>
+  <footer>
+    <nav aria-label="GistThis links">
+      <a href="/GistThis/">GistThis</a>
+      <a href="/GistThis/en/privacy/">Privacy</a>
+      <a href="/GistThis/en/terms/">Terms</a>
+      <a href="/GistThis/support/">Support</a>
+    </nav>
+    <p id="copyright">&#169; 2026 Robotic Jam LLC</p>
+    <p class="note" style="margin-top:8px">GistThis is an independent app and is not affiliated with, sponsored or endorsed by YouTube, Google or Anthropic. YouTube is a trademark of Google LLC. Claude is a trademark of Anthropic, PBC.</p>
+  </footer>
+</div>
+
 <!-- ======================= Contact ======================= -->
 <div id="Contact" class="tabcontent">
   <div class="wrap page">
@@ -690,7 +738,7 @@ footer a:hover { color: var(--text); }
         }
     });
 </script>
-<noscript><p style="text-align:center;padding:40px 20px">This page needs JavaScript to switch between projects. <a href="https://itunes.apple.com/us/app/runintervals/id1387917509">RunIntervals on the App Store</a> &middot; <a href="privacy.html">Privacy</a> &middot; <a href="privacidad.html">Privacidad</a></p></noscript>
+<noscript><p style="text-align:center;padding:40px 20px">This page needs JavaScript to switch between projects. <a href="https://itunes.apple.com/us/app/runintervals/id1387917509">RunIntervals on the App Store</a> &middot; <a href="/GistThis/">GistThis</a> &middot; <a href="privacy.html">Privacy</a> &middot; <a href="privacidad.html">Privacidad</a></p></noscript>
 
 </body>
 </html>
