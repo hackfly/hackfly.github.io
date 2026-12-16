@@ -88,7 +88,8 @@
             <p><strong>Robotic Jam LLC</strong></p>
             <p>info@roboticjam.com</p>
             <hr>
-            <p>© 2026 Robotic Jam LLC</p>
+            <p>© <span class="copy-year">2026</span> Robotic Jam LLC</p>
+            <script>document.querySelectorAll(".copy-year").forEach(e => { const y = new Date().getFullYear(); if (y > 2026) e.textContent = y; });</script>
         </div>
     </div>
 </body>

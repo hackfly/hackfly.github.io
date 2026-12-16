@@ -250,7 +250,8 @@
         <a href="/">Robotic Jam</a>
       </nav>
     </div>
-    <p>&copy; 2026 Robotic Jam LLC</p>
+    <p>&copy; <span class="copy-year">2026</span> Robotic Jam LLC</p>
+    <script>document.querySelectorAll(".copy-year").forEach(e => { const y = new Date().getFullYear(); if (y > 2026) e.textContent = y; });</script>
     <p class="tm">GistThis is an independent app and is not affiliated with, sponsored or endorsed by YouTube, Google or Anthropic. YouTube is a trademark of Google LLC. Claude is a trademark of Anthropic, PBC. Apple, iPhone, iPad, Mac, Safari and iCloud are trademarks of Apple Inc., registered in the U.S. and other countries and regions. App Store is a service mark of Apple Inc.</p>
   </div>
 </footer>

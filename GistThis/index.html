@@ -56,7 +56,7 @@
           <span class="name">GistThis<small>for iPhone, iPad and Mac</small></span>
         </div>
         <h1 id="hero-title">Make <em>better use</em> of your <span class="nw">video-watching</span>&nbsp;time.</h1>
-        <p class="lede"><strong>The gist of any video, before you press play.</strong> Share a YouTube video to GistThis and a clear summary streams in within seconds, every point stamped with the moment it happens.</p>
+        <p class="lede"><strong>The gist of any video, before you press play.</strong> Share a YouTube video to GistThis and a clear summary is presented within seconds, every point stamped with the moment it happens.</p>
         <div class="cta">
           <!-- App Store: when the app is live, replace this span with
                <a class="badge" href="https://apps.apple.com/app/id0000000000">… Download on the App Store …</a>
@@ -127,7 +127,7 @@
         <div class="get">
           <p class="tag">What you get</p>
           <h3>The gist <em>appears.</em></h3>
-          <p>A clear summary streams in within seconds, every point stamped with the moment it happens. Read it, and you know what the video says and whether it deserves your time.</p>
+          <p>A clear summary is presented within seconds, every point stamped with the moment it happens, along with a &ldquo;Worth watching?&rdquo; recommendation. Read it, and you know what the video says and whether it deserves your time.</p>
         </div>
       </div>
 
@@ -395,7 +395,8 @@
         <a href="/">Robotic Jam</a>
       </nav>
     </div>
-    <p>&copy; 2026 Robotic Jam LLC</p>
+    <p>&copy; <span class="copy-year">2026</span> Robotic Jam LLC</p>
+    <script>document.querySelectorAll(".copy-year").forEach(e => { const y = new Date().getFullYear(); if (y > 2026) e.textContent = y; });</script>
     <p class="tm">GistThis is an independent app and is not affiliated with, sponsored or endorsed by YouTube, Google or Anthropic. YouTube is a trademark of Google LLC. Claude is a trademark of Anthropic, PBC. Apple, iPhone, iPad, Mac, Safari and iCloud are trademarks of Apple Inc., registered in the U.S. and other countries and regions. App Store is a service mark of Apple Inc. Video shown in illustrations is fictional.</p>
   </div>
 </footer>
