@@ -27,14 +27,14 @@
 <meta name="twitter:title" content="GistThis – Make better use of your video-watching time">
 <meta name="twitter:description" content="The gist of any YouTube video, before you press play. Share a video and a clear summary streams in, every point with a timestamp. For iPhone, iPad and Mac.">
 <meta name="twitter:image" content="https://roboticjam.com/GistThis/img/og.png">
-<link rel="stylesheet" href="/GistThis/gt.css?v=2">
+<link rel="stylesheet" href="/GistThis/gt.css?v=5">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="bar">
   <div class="wrap">
-    <a class="brand" href="/GistThis/"><img src="/GistThis/img/icon-256.png" alt="" width="30" height="30">GistThis <span class="by">by Robotic Jam</span></a>
+    <span class="brand"><span class="home"><img src="/GistThis/img/icon-256.png" alt="" width="30" height="30">GistThis</span> <a class="by" href="/">by Robotic Jam</a></span>
     <nav aria-label="GistThis">
       <a class="opt" href="#how">How it works</a>
       <a class="opt" href="#styles">Styles</a>
@@ -174,7 +174,7 @@
     <div class="wrap">
       <header>
         <p class="eyebrow">Two ways to read a video</p>
-        <h2 id="styles-title">Pick the depth. <em>Change your mind</em> anytime.</h2>
+        <h2 id="styles-title">Pick the depth. <em>Switch styles</em> before you save.</h2>
         <p class="lede">Skim the highlights or keep the detail. Both end with a Worth watching? verdict, so you know whether the full video deserves your evening.</p>
       </header>
       <div class="styles">
@@ -213,7 +213,7 @@
           </div>
         </article>
       </div>
-      <p class="foot-note">Long videos use a little more; the app tells you first. Videos without captions get a shorter gist from the title, description and top comments, for 1 credit.</p>
+      <p class="foot-note">Long videos use more, and switching styles makes a new gist; the app shows the cost first. Videos without captions get a shorter gist from the title, description and top comments, for 1 credit.</p>
     </div>
   </section>
 
@@ -231,7 +231,7 @@
           </li>
           <li>
             <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5 5-2z"/></svg></span>
-            <div><h3>A Safari extension</h3><p>On Mac, right-click a video or a link and choose <b>Gist This</b>. On iPhone and iPad, tap the GistThis button in Safari.</p></div>
+            <div><h3>A Safari extension</h3><p>On Mac, right-click a video link and choose <b>Gist This</b>, or a video page and choose <b>Gist This Video</b>. On iPhone and iPad, tap the GistThis button in Safari.</p></div>
           </li>
           <li>
             <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg></span>
@@ -254,12 +254,11 @@
             <div>Open Link in New Window</div>
             <div>Copy Link</div>
             <hr>
-            <div class="hl"><img src="/GistThis/img/icon-256.png" alt="" width="15" height="15">Gist This</div>
+            <div class="hl"><img src="/GistThis/img/icon-256.png" alt="" width="15" height="15">Gist This<svg class="cursor" viewBox="0 0 14 20" aria-hidden="true"><path d="M1 1v15l4-4 3 7 2-1-3-7h6z" fill="#fff" stroke="#000" stroke-width="1"/></svg></div>
             <hr>
             <div class="dim">Inspect Element</div>
             <div class="sub">Services</div>
           </div>
-          <svg class="cursor" viewBox="0 0 14 20" aria-hidden="true"><path d="M1 1v15l4-4 3 7 2-1-3-7h6z" fill="#fff" stroke="#000" stroke-width="1"/></svg>
         </div>
       </div>
     </div>
@@ -299,7 +298,7 @@
               <p>Unlimited gists billed to your own Anthropic account. Requests go straight from your device to Anthropic and never touch our server.</p>
             </div>
           </div>
-          <p class="small">Prices are in US dollars and may vary by country or region; tax included where applicable. Payment is charged to your Apple Account. See the <a href="/GistThis/en/terms/">Terms of Use</a> for subscription details.</p>
+          <p class="small">Prices are in US dollars and may vary by country or region; tax may be added depending on your region. Payment is charged to your Apple Account. See the <a href="/GistThis/en/terms/">Terms of Use</a> for subscription details.</p>
         </div>
       </div>
     </div>
@@ -319,7 +318,7 @@
           </div>
           <div>
             <h3>Passed through, not kept</h3>
-            <p>To write a gist, the video&rsquo;s transcript, title, description and top comments go through our server to Anthropic&rsquo;s Claude. We don&rsquo;t store them.</p>
+            <p>To write a gist, the video&rsquo;s transcript, title, top comments and, for videos without captions, its description go through our server to Anthropic&rsquo;s Claude. We don&rsquo;t store them.</p>
           </div>
           <div>
             <h3>Your library is yours</h3>
@@ -345,7 +344,7 @@
         </details>
         <details>
           <summary>What does a credit buy?</summary>
-          <div class="a"><p>A Quick gist uses 1 credit; Detailed notes use 2. Long videos use a little more, and the app tells you before you spend anything. The first 3 follow-up questions on each gist are free; after that, each one uses 1 credit.</p></div>
+          <div class="a"><p>A Quick gist uses 1 credit; Detailed notes use 2. Long videos use more, and the app shows the cost before you spend anything. The first 3 follow-up questions on each gist are free; after that, each one uses 1 credit.</p></div>
         </details>
         <details>
           <summary>Which videos does it work with?</summary>
@@ -387,7 +386,7 @@
 <footer class="site-foot">
   <div class="wrap">
     <div class="top">
-      <a class="brand" href="/GistThis/"><img src="/GistThis/img/icon-256.png" alt="" width="30" height="30">GistThis <span class="by">by Robotic Jam</span></a>
+      <span class="brand"><span class="home"><img src="/GistThis/img/icon-256.png" alt="" width="30" height="30">GistThis</span> <a class="by" href="/">by Robotic Jam</a></span>
       <nav aria-label="GistThis links">
         <a href="/GistThis/en/privacy/">Privacy Policy</a>
         <a href="/GistThis/en/terms/">Terms of Use</a>

@@ -18,13 +18,13 @@
 <meta property="og:url" content="https://roboticjam.com/GistThis/en/privacy/">
 <meta property="og:image" content="https://roboticjam.com/GistThis/img/og.png">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="/GistThis/gt.css?v=2">
+<link rel="stylesheet" href="/GistThis/gt.css?v=5">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="bar">
   <div class="wrap">
-    <a class="brand" href="/GistThis/"><img src="/GistThis/img/icon-256.png" alt="" width="30" height="30">GistThis <span class="by">by Robotic Jam</span></a>
+    <span class="brand"><a class="home" href="/GistThis/"><img src="/GistThis/img/icon-256.png" alt="" width="30" height="30">GistThis</a> <a class="by" href="/">by Robotic Jam</a></span>
     <nav aria-label="GistThis">
       <a href="/GistThis/en/privacy/" aria-current="page">Privacy</a>
       <a href="/GistThis/en/terms/">Terms</a>
@@ -38,7 +38,7 @@
     <p class="eyebrow">Legal</p>
     <h1>Privacy Policy</h1>
     <p class="lede">GistThis has no accounts, no ads and no tracking. It knows you by an anonymous ID, keeps only what it needs to run your credits, and never learns which videos you gist.</p>
-    <p class="meta-line">Robotic Jam LLC · Effective December 15, 2026</p>
+    <p class="meta-line">Robotic Jam LLC · Effective December 16, 2026</p>
   </div>
 
   <div class="doc">
@@ -97,7 +97,7 @@
           <thead><tr><th scope="col">What</th><th scope="col">Why</th></tr></thead>
           <tbody>
             <tr><td>Credit ledger</td><td>Your balance, plus each credit grant (starter credits, packs, Plus) and each charge, with its time and a gist ID. The gist ID is a one-way hash of the gist&rsquo;s contents, so it ties free follow-ups to the right gist without telling us which video it was.</td></tr>
-            <tr><td>Purchase records</td><td>Transaction IDs, product, dates and status (renewed, expired, refunded) for your in-app purchases, as Apple reports them, so we can add credits, restore purchases and honour refunds.</td></tr>
+            <tr><td>Purchase records</td><td>For each in-app purchase, as Apple reports it: its transaction ID, what it added, when, and whether it was refunded; for GistThis Plus, also the subscription&rsquo;s product and current period; so we can add credits, restore purchases and honour refunds.</td></tr>
             <tr><td>Daily usage counts</td><td>How many gists of each type and follow-ups you used on a day, the credits spent and the AI processing size. This powers Purchase History in the app, fair-use limits and our cost tracking. It never says which video.</td></tr>
             <tr><td>App integrity data</td><td>If enabled, Apple&rsquo;s App Attest and DeviceCheck let us confirm that requests come from a genuine copy of GistThis and that starter credits are given once per device. We keep an App Attest key identifier and counter; these are Apple-issued and don&rsquo;t identify you.</td></tr>
           </tbody>
@@ -108,8 +108,8 @@
       <h2 id="gist">Making a gist</h2>
       <p>When you ask for a gist using credits, the app sends the following <strong>through our server to Anthropic&rsquo;s Claude API</strong>, which writes the gist and streams it back to you:</p>
       <ul>
-        <li>the video&rsquo;s transcript (captions), title, channel name, length and description;</li>
-        <li>a few of the video&rsquo;s top public comments, without author names, to inform the &ldquo;Worth watching?&rdquo; verdict;</li>
+        <li>the video&rsquo;s transcript (captions), title, channel name and length, and, for a video without captions, its description;</li>
+        <li>up to 40 of the video&rsquo;s top public comments and their like counts, without author names, to inform the &ldquo;Worth watching?&rdquo; verdict;</li>
         <li>any follow-up questions you ask about that gist, with the conversation so far.</li>
       </ul>
       <p>Our server passes this through to count credits and does not store it. Anthropic processes it as our service provider under its <a href="https://www.anthropic.com/legal/commercial-terms" rel="noopener">Commercial Terms of Service</a> and <a href="https://www.anthropic.com/legal/privacy" rel="noopener">Privacy Policy</a>. Please don&rsquo;t type personal information into follow-up questions that you wouldn&rsquo;t want processed this way.</p>
@@ -147,17 +147,18 @@
 
       <h2 id="choices">Your choices and rights</h2>
       <ul>
-        <li>Delete saved gists in the app at any time; deleting the app removes its local data.</li>
+        <li>Delete saved gists in the app at any time; deleting the app removes the gists stored on that device. Gists synced to iCloud stay in your iCloud account until you delete them in the app, and an Anthropic API key you added stays in the device&rsquo;s Keychain, so remove it in Settings first.</li>
         <li>Turn off iCloud for GistThis in Settings to stop library sync (your credits then stay on that device).</li>
         <li>Use your own API key to keep gist requests off our server entirely.</li>
+        <li>Delete your records on our server at any time in GistThis: <strong>Settings ▸ Delete Server Data</strong>. This erases your balance, including unused credits, your purchase records and your usage counts. We keep only a note that your free starter credits were already given, a balance below zero if a refund took back credits you&rsquo;d already used, and, if you subscribe to GistThis Plus, what&rsquo;s needed to keep it working (the subscription and this month&rsquo;s credits). Your device&rsquo;s App Attest key, if it has one (a public key Apple uses to vouch for the app) also stays, so the app keeps working.</li>
       </ul>
-      <p>Depending on where you live, you may have rights to know, access, correct or delete personal information, and to appeal a decision we make about your request. Because we hold no name or email, the simplest way for us to find your records is the Order ID from an Apple purchase receipt. Questions or requests? Email <a href="mailto:info@roboticjam.com">info@roboticjam.com</a>. We won&rsquo;t treat you differently for using these rights. Deleting your records removes your balance and any unused credits.</p>
+      <p>Depending on where you live, you may have rights to know, access, correct or delete personal information, and to appeal a decision we make about your request. The quickest way to delete your data is <strong>Settings ▸ Delete Server Data</strong> in the app. Questions or requests? Email <a href="mailto:info@roboticjam.com">info@roboticjam.com</a>. We won&rsquo;t treat you differently for using these rights.</p>
 
       <h2 id="children">Children</h2>
       <p>GistThis isn&rsquo;t directed to children under 13. We don&rsquo;t ask anyone for their name, email or contact details. If a child under 13 contacts us, we&rsquo;ll use their message only to reply and then delete it.</p>
 
       <h2 id="changes">Changes and contact</h2>
-      <p>If we change this policy, we&rsquo;ll update the date at the top, and for significant changes we&rsquo;ll give notice in the app. Questions, requests or concerns: <a href="mailto:info@roboticjam.com">info@roboticjam.com</a>.</p>
+      <p>If we change this policy, we&rsquo;ll update the date at the top, and for significant changes we&rsquo;ll give notice on this page in advance. Questions, requests or concerns: <a href="mailto:info@roboticjam.com">info@roboticjam.com</a>.</p>
       <p>Robotic Jam LLC, Texas, United States.</p>
     </article>
   </div>
@@ -166,7 +167,7 @@
 <footer class="site-foot">
   <div class="wrap">
     <div class="top">
-      <a class="brand" href="/GistThis/"><img src="/GistThis/img/icon-256.png" alt="" width="30" height="30">GistThis <span class="by">by Robotic Jam</span></a>
+      <span class="brand"><a class="home" href="/GistThis/"><img src="/GistThis/img/icon-256.png" alt="" width="30" height="30">GistThis</a> <a class="by" href="/">by Robotic Jam</a></span>
       <nav aria-label="GistThis links">
         <a href="/GistThis/">About GistThis</a>
         <a href="/GistThis/en/privacy/">Privacy Policy</a>

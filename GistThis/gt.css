@@ -82,9 +82,11 @@ img { max-width: 100%; height: auto; }
     border-bottom: 1px solid var(--line);
 }
 .bar .wrap { display: flex; align-items: center; gap: 18px; height: 60px; }
-.brand { display: inline-flex; align-items: center; gap: 10px; color: var(--text); text-decoration: none; font-weight: 700; font-size: 17px; letter-spacing: -0.01em; }
+.brand { display: inline-flex; align-items: baseline; gap: 6px; font-weight: 700; font-size: 17px; letter-spacing: -0.01em; }
+.brand .home { display: inline-flex; align-items: center; gap: 10px; align-self: center; color: var(--text); text-decoration: none; }
 .brand img { width: 30px; height: 30px; border-radius: 7px; display: block; }
-.brand .by { color: var(--faint); font-weight: 500; font-size: 13px; margin-left: 2px; }
+.brand .by { color: var(--faint); font-weight: 500; font-size: 13px; text-decoration: none; }
+.brand a.by:hover, .brand a.by:focus-visible { color: var(--text); text-decoration: underline; }
 .bar nav { display: flex; gap: 2px; margin-left: auto; overflow-x: auto; scrollbar-width: none; }
 .bar nav::-webkit-scrollbar { display: none; }
 .bar nav a { flex: none; color: var(--muted); text-decoration: none; font-size: 14.5px; padding: 7px 12px; border-radius: 999px; transition: color .2s, background-color .2s; }
@@ -317,11 +319,11 @@ kbd { font-family: var(--sans); font-size: .92em; padding: 0 5px; border: 1px so
 }
 .menu div { padding: 3px 10px; border-radius: 5px; display: flex; align-items: center; gap: 8px; }
 .menu hr { border: 0; border-top: 1px solid #ffffff1f; margin: 4px 6px; }
-.menu .hl { background: #1f6fd6; color: #fff; }
+.menu .hl { background: #1f6fd6; color: #fff; position: relative; }
 .menu .hl img { width: 15px; height: 15px; border-radius: 4px; }
 .menu .dim { color: #8d8d92; }
 .menu .sub::after { content: "›"; margin-left: auto; color: #9a9a9f; }
-.cursor { position: absolute; left: calc(42% - 6px); top: calc(22% - 8px); width: 14px; height: 20px; }
+.cursor { position: absolute; right: 16px; top: 45%; width: 14px; height: 20px; filter: drop-shadow(0 1px 1px #0006); }
 .devices-row { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 18px; }
 
 /* ---------- pricing ---------- */
@@ -409,6 +411,7 @@ kbd { font-family: var(--sans); font-size: .92em; padding: 0 5px; border: 1px so
 .toc a:hover { color: var(--text); border-left-color: var(--orange); }
 .prose { max-width: 720px; font-size: 16.5px; line-height: 1.72; }
 .prose h2 { font-family: var(--serif); font-weight: 600; font-size: 1.65rem; letter-spacing: -0.015em; margin: 52px 0 14px; scroll-margin-top: 84px; }
+.faq details[id] { scroll-margin-top: 84px; }
 .prose h2:first-child { margin-top: 0; }
 .prose h3 { font-size: 1.08rem; margin: 28px 0 8px; letter-spacing: -0.005em; }
 .prose p, .prose li { color: var(--muted); }
@@ -486,11 +489,10 @@ td:first-child { color: var(--text); font-weight: 600; }
     .band .grid3 { grid-template-columns: 1fr; }
     .packs { grid-template-columns: 1fr 1fr 1fr; gap: 6px; }
     .packs div { padding: 9px 9px; }
-    .brand .by { display: none; }
+    .bar .brand .by { display: none; }
     .bar .wrap { gap: 8px; }
     .bar nav a { padding: 7px 9px; font-size: 14px; }
     .menu { left: 22%; width: 190px; font-size: 11.5px; }
-    .cursor { left: calc(22% - 6px); }
     .mac .page { grid-template-columns: 1fr; }
     .mac .lines { display: none; }
     .toc ol { columns: 1; }

@@ -18,13 +18,13 @@
 <meta property="og:url" content="https://roboticjam.com/GistThis/support/">
 <meta property="og:image" content="https://roboticjam.com/GistThis/img/og.png">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="/GistThis/gt.css?v=2">
+<link rel="stylesheet" href="/GistThis/gt.css?v=5">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="bar">
   <div class="wrap">
-    <a class="brand" href="/GistThis/"><img src="/GistThis/img/icon-256.png" alt="" width="30" height="30">GistThis <span class="by">by Robotic Jam</span></a>
+    <span class="brand"><a class="home" href="/GistThis/"><img src="/GistThis/img/icon-256.png" alt="" width="30" height="30">GistThis</a> <a class="by" href="/">by Robotic Jam</a></span>
     <nav aria-label="GistThis">
       <a href="/GistThis/en/privacy/">Privacy</a>
       <a href="/GistThis/en/terms/">Terms</a>
@@ -37,7 +37,7 @@
   <div class="doc-hero">
     <p class="eyebrow">Support</p>
     <h1>How can we help?</h1>
-    <p class="lede">Answers to the questions people ask most, from credits and subscriptions to the Safari extension. If yours isn&rsquo;t here, email us: a real person reads every message.</p>
+    <p class="lede">Answers to the questions people ask most, from credits and subscriptions to the Safari extension. If yours isn&rsquo;t here, email us.</p>
   </div>
 
   <div class="contact-card support-contact">
@@ -93,15 +93,14 @@
         <details>
           <summary>How do credits work?</summary>
           <div class="a">
-            <p>You get <strong>10 free credits</strong> when you first open the app. A Quick gist uses 1 credit, Detailed notes use 2. The first 3 follow-ups on each gist are free; after that, each uses 1 credit. Long videos may use a little more, and the app always shows the cost first.</p>
+            <p>You get <strong>10 free credits</strong> when you first open the app. A Quick gist uses 1 credit, Detailed notes use 2. The first 3 follow-ups on each gist are free; after that, each uses 1 credit. Long videos use more, and switching a gist to another style makes a new gist; the app shows the cost first.</p>
             <p>When you need more, buy a pack (30 credits $1.99, 100 credits $4.99, 250 credits $9.99) or subscribe to <a href="#plus">GistThis Plus</a>. Prices are in US dollars and may vary by region.</p>
           </div>
         </details>
         <details>
           <summary>My credits are missing on my other device.</summary>
           <div class="a">
-            <p>Your balance follows your iCloud account. Check that both devices are signed in to the same Apple Account with iCloud turned on, and that iCloud is allowed for GistThis. If iCloud was off when you bought credits, they stay on the device you bought them on.</p>
-            <p>Still missing? Email us with the Order ID from your Apple receipt and we&rsquo;ll sort it out.</p>
+            <p>Your balance is linked to your iCloud account, so every device signed in to the same Apple Account with iCloud gets the same balance. Check that both devices are signed in to iCloud, then close and reopen GistThis on each. If iCloud was off when you bought credits, those credits stay with the device you bought them on.</p>
           </div>
         </details>
         <details>
@@ -119,16 +118,16 @@
             <p>This restores GistThis Plus and the Use Your Own Key unlock. Credits are used up as you spend them, so they aren&rsquo;t restored by Apple; your unspent balance follows your iCloud account instead.</p>
           </div>
         </details>
-        <details>
+        <details id="refund">
           <summary>How do I get a refund?</summary>
           <div class="a">
             <p>Apple handles all App Store payments, so refunds go through Apple: visit <a href="https://reportaproblem.apple.com" rel="noopener">reportaproblem.apple.com</a>, sign in, choose the purchase and select <strong>Request a refund</strong>. We can&rsquo;t issue refunds ourselves.</p>
-            <p>If Apple approves it, the credits or subscription it paid for are removed from your balance.</p>
+            <p>If Apple approves the refund, we remove what that purchase gave you: a credit pack&rsquo;s credits come off your balance, a refunded GistThis Plus subscription ends, and a refunded Use Your Own Key unlock is turned off. If you&rsquo;ve already spent refunded credits, your balance can drop below zero until you add more.</p>
           </div>
         </details>
         <details>
           <summary>A purchase went through but I didn&rsquo;t get my credits.</summary>
-          <div class="a"><p>Close and reopen GistThis while connected to the internet, then check your balance. If the credits still haven&rsquo;t arrived, email us with the Order ID from Apple&rsquo;s receipt email and we&rsquo;ll add them.</p></div>
+          <div class="a"><p>Close and reopen GistThis while connected to the internet; the app retries the purchase automatically. If the credits still haven&rsquo;t arrived after that, you can request a refund from Apple at <a href="https://reportaproblem.apple.com" rel="noopener">reportaproblem.apple.com</a>.</p></div>
         </details>
       </div>
 
@@ -201,7 +200,7 @@
               <li>In Safari, choose <kbd>Safari ▸ Settings</kbd>, then click <strong>Extensions</strong>.</li>
               <li>Tick <strong>GistThis</strong>. When Safari asks, allow it on youtube.com.</li>
             </ol>
-            <p>Then right-click a video or a video link and choose <strong>Gist This</strong>.</p>
+            <p>Then right-click a video link and choose <strong>Gist This</strong>, or right-click a video page and choose <strong>Gist This Video</strong>.</p>
           </div>
         </details>
         <details>
@@ -229,7 +228,7 @@
         </details>
         <details>
           <summary>How do I delete my data?</summary>
-          <div class="a"><p>Delete saved gists in the app; deleting the app removes its local data. To delete the records on our server, email us with an Order ID from an Apple purchase receipt so we can find them. Deleting them also removes your balance and any unused credits.</p></div>
+          <div class="a"><p>Delete saved gists in the app; deleting the app removes the gists stored on that device. Gists synced to iCloud stay in your iCloud account until you delete them in the app, and an Anthropic API key you added stays in the device&rsquo;s Keychain, so remove it in Settings first. To delete your records on our server, open <strong>Settings</strong> in GistThis and tap <strong>Delete Server Data</strong>. This also erases your balance and any unused credits; an active GistThis Plus subscription keeps working.</p></div>
         </details>
       </div>
 
@@ -241,7 +240,7 @@
 <footer class="site-foot">
   <div class="wrap">
     <div class="top">
-      <a class="brand" href="/GistThis/"><img src="/GistThis/img/icon-256.png" alt="" width="30" height="30">GistThis <span class="by">by Robotic Jam</span></a>
+      <span class="brand"><a class="home" href="/GistThis/"><img src="/GistThis/img/icon-256.png" alt="" width="30" height="30">GistThis</a> <a class="by" href="/">by Robotic Jam</a></span>
       <nav aria-label="GistThis links">
         <a href="/GistThis/">About GistThis</a>
         <a href="/GistThis/en/privacy/">Privacy Policy</a>
@@ -255,5 +254,10 @@
     <p class="tm">GistThis is an independent app and is not affiliated with, sponsored or endorsed by YouTube, Google or Anthropic. YouTube is a trademark of Google LLC. Claude is a trademark of Anthropic, PBC. Apple, iPhone, iPad, Mac, Safari and iCloud are trademarks of Apple Inc., registered in the U.S. and other countries and regions. App Store is a service mark of Apple Inc.</p>
   </div>
 </footer>
+<script>
+/* Open the question a link points at, e.g. /GistThis/support/#refund from the app. */
+function openHash(){var d=location.hash&&document.getElementById(location.hash.slice(1));if(d&&d.tagName==="DETAILS"){d.open=true;d.scrollIntoView();}}
+openHash();addEventListener("hashchange",openHash);
+</script>
 </body>
 </html>

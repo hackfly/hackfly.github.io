@@ -51,23 +51,23 @@ img { max-width: 100%; }
     overflow-x: auto; scrollbar-width: none;
 }
 .tab::-webkit-scrollbar { display: none; }
-.tab button {
-    flex: none;
+.tab .tablinks {
+    flex: none; display: inline-block; text-decoration: none;
     background: none; border: 0; cursor: pointer;
     color: var(--muted); font: inherit; font-size: 15px;
     padding: 8px 14px; border-radius: 999px;
     transition: color .2s, background-color .2s;
 }
-.tab button:first-child { color: var(--text); font-weight: 700; margin-right: auto; padding-left: 4px; }
-.tab button:hover { color: var(--text); }
-.tab button.active { color: var(--text); background: #ffffff14; }
-.tab button:first-child.active { background: none; }
+.tab .tablinks:first-child { color: var(--text); font-weight: 700; margin-right: auto; padding-left: 4px; }
+.tab .tablinks:hover { color: var(--text); }
+.tab .tablinks.active { color: var(--text); background: #ffffff14; }
+.tab .tablinks:first-child.active { background: none; }
 
 /* desktop only: a short description under a project link on hover or keyboard focus */
 @media (hover: hover) and (min-width: 861px) {
     .tab { overflow: visible; }
-    .tab button[data-tip] { position: relative; }
-    .tab button[data-tip]::after {
+    .tab .tablinks[data-tip] { position: relative; }
+    .tab .tablinks[data-tip]::after {
         content: attr(data-tip);
         position: absolute; top: calc(100% + 12px); right: 0; width: max-content; max-width: 260px;
         padding: 10px 14px; border-radius: 12px;
@@ -76,7 +76,7 @@ img { max-width: 100%; }
         opacity: 0; visibility: hidden; transform: translateY(-4px);
         transition: opacity .15s, transform .15s, visibility .15s; pointer-events: none;
     }
-    .tab button[data-tip]:hover::after, .tab button[data-tip]:focus-visible::after { opacity: 1; visibility: visible; transform: none; }
+    .tab .tablinks[data-tip]:hover::after, .tab .tablinks[data-tip]:focus-visible::after { opacity: 1; visibility: visible; transform: none; }
 }
 
 .tabcontent { display: none; }
@@ -241,8 +241,6 @@ footer a:hover { color: var(--text); }
 .screenshots img, .screenshots video { max-width: 200px; height: auto; margin: 12px; border-radius: 12px; border: 1px solid var(--line); }
 .description { white-space: pre-line; margin: auto; width: 90%; max-width: 600px; color: var(--muted); }
 .mail svg { width: 44px; height: 44px; }
-.gt-icon { width: 168px; height: 168px; border-radius: 37px; box-shadow: 0 24px 60px #000a, 0 0 90px #146b7940; }
-.gt-grid { margin: 72px auto 0; max-width: 900px; text-align: left; }
 
 @media (max-width: 860px) {
     .ri-hero .wrap { display: block; min-height: 0; }
@@ -265,7 +263,7 @@ footer a:hover { color: var(--text); }
 @media (max-width: 520px) {
     .grid { grid-template-columns: 1fr; }
     .tab { padding: 8px 10px; }
-    .tab button { padding: 8px 10px; font-size: 14px; }
+    .tab .tablinks { padding: 8px 10px; font-size: 14px; }
     .seg button { padding: 8px 14px; }
 }
 @media (prefers-reduced-motion: reduce) {
@@ -282,7 +280,7 @@ footer a:hover { color: var(--text); }
   <button class="tablinks" onclick="openTab(event, 'HexFold')" data-tip="A mobile puzzler on hexagonal tiles. Coming soon.">HexFold</button>
   <button class="tablinks" onclick="openTab(event, 'BigSeconds')" data-tip="A clock you can read from across the room, with voice alerts.">BigSeconds</button>
   <button class="tablinks" onclick="openTab(event, 'RunIntervals')" data-tip="Run/walk interval timer for iPhone and Apple Watch.">RunIntervals</button>
-  <button class="tablinks" onclick="openTab(event, 'GistThis')" data-tip="The gist of any YouTube video, with timestamps. iPhone, iPad and Mac. Coming soon.">GistThis</button>
+  <a class="tablinks" href="/GistThis/" data-tip="The gist of any YouTube video, with timestamps. iPhone, iPad and Mac. Coming soon.">GistThis</a>
 </div>
 
 <!-- ======================= Robotic Jam ======================= -->
@@ -587,51 +585,6 @@ footer a:hover { color: var(--text); }
   </footer>
 </div>
 
-<!-- ======================= GistThis ======================= -->
-<div id="GistThis" class="tabcontent">
-  <div class="wrap page">
-    <div class="splash">
-      <div class="left">
-        <h1>GistThis</h1>
-        <p>The gist of any YouTube video, before you press play. Share a video and a clear summary streams in, every point with a timestamp. For iPhone, iPad and Mac.</p>
-        <a class="btn" href="/GistThis/">Meet GistThis</a>
-        <p class="note" style="margin-top:10px">Coming soon to the App Store &middot; No account, no ads, no tracking</p>
-      </div>
-      <div class="right">
-        <picture><source type="image/webp" data-srcset="GistThis/img/icon-256.webp"><img class="gt-icon" data-src="GistThis/img/icon-256.png" width="168" height="168" alt="GistThis app icon: a cream speech bubble with an orange play button and lines of text, on a teal tile"></picture>
-      </div>
-    </div>
-
-    <div class="grid gt-grid">
-      <div class="feat">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6h14M5 11h14M5 16h9"/></svg>
-        <h3>Quick gist</h3>
-        <p>The bottom line and the points that matter, each with its timestamp. Readable in under a minute.</p>
-      </div>
-      <div class="feat">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h4"/></svg>
-        <h3>Detailed notes</h3>
-        <p>Section-by-section notes that keep the numbers, names and steps.</p>
-      </div>
-      <div class="feat">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 12s3.5-6.5 9.5-6.5S21.5 12 21.5 12s-3.5 6.5-9.5 6.5S2.5 12 2.5 12z"/><circle cx="12" cy="12" r="2.8"/></svg>
-        <h3>Worth watching?</h3>
-        <p>Every gist ends with a straight verdict, Yes, Peek, Skim or Skip, before you spend the evening on it.</p>
-      </div>
-    </div>
-  </div>
-  <footer>
-    <nav aria-label="GistThis links">
-      <a href="/GistThis/">GistThis</a>
-      <a href="/GistThis/en/privacy/">Privacy</a>
-      <a href="/GistThis/en/terms/">Terms</a>
-      <a href="/GistThis/support/">Support</a>
-    </nav>
-    <p id="copyright">&#169; 2026 Robotic Jam LLC</p>
-    <p class="note" style="margin-top:8px">GistThis is an independent app and is not affiliated with, sponsored or endorsed by YouTube, Google or Anthropic. YouTube is a trademark of Google LLC. Claude is a trademark of Anthropic, PBC.</p>
-  </footer>
-</div>
-
 <!-- ======================= Contact ======================= -->
 <div id="Contact" class="tabcontent">
   <div class="wrap page">
@@ -710,6 +663,7 @@ footer a:hover { color: var(--text); }
     // Check if there's a tab parameter when page loads
     document.addEventListener('DOMContentLoaded', function() {
         var tab = getParameterByName('tab');
+        if (tab === 'GistThis') { location.replace('/GistThis/'); return; }
         if (tab && document.getElementById(tab) && document.getElementById(tab).className === 'tabcontent') {
             openTab(false, tab);
             showTabUrl(tab);
