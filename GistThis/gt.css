@@ -512,3 +512,27 @@ td:first-child { color: var(--text); font-weight: 600; }
     body { background: #fff; color: #000; }
     .prose p, .prose li { color: #000; }
 }
+
+/* Beta invite page */
+.beta-cta { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; }
+.closing .beta-cta { align-items: center; }
+.beta-cta .btn { padding: 9px 16px; font-size: 14px; }
+.beta-card { max-width: 480px; background: var(--card); border: 1px solid var(--line2); border-radius: 18px; padding: 26px 24px; margin-top: 8px; }
+.beta-card .field { display: block; font-size: 13px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin-bottom: 8px; }
+.beta-card input[type="email"] { width: 100%; font: inherit; font-size: 16px; color: var(--text); background: var(--bg); border: 1px solid var(--line2); border-radius: 12px; padding: 12px 14px; outline: none; transition: border-color .15s, box-shadow .15s; }
+.beta-card input[type="email"]:focus { border-color: var(--accent); box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 25%, transparent); }
+.beta-card input.invalid { border-color: #e5484d; }
+.beta-card .hint { font-size: 13.5px; color: var(--muted); margin: 8px 0 0; }
+.beta-card .hint.err { color: #e5484d; }
+.beta-card .turnstile-slot { margin: 20px 0; min-height: 65px; }
+.beta-card .btn { border: 0; cursor: pointer; font-family: inherit; width: 100%; justify-content: center; }
+.beta-card .btn:disabled { opacity: .5; cursor: default; transform: none; box-shadow: none; }
+.beta-card .formerr { margin: 14px 0 0; font-size: 14px; color: #e5484d; }
+.beta-card .formerr a { color: inherit; }
+.beta-card #done { text-align: center; padding: 6px 0; }
+.beta-card #done .mark { font-size: 40px; color: var(--accent); margin: 0 0 6px; }
+.beta-card #done h2 { margin: 0 0 8px; font-size: 22px; }
+.beta-card #done p { color: var(--muted); margin: 0; }
+.beta-card [hidden] { display: none !important; }
+.beta-card .hp { position: absolute; left: -9999px; width: 1px; height: 1px; }
+.beta-note { max-width: 480px; font-size: 13.5px; color: var(--muted); margin: 18px 0 60px; }
