@@ -83,7 +83,9 @@ img { max-width: 100%; height: auto; }
 }
 .bar .wrap { display: flex; align-items: center; gap: 18px; height: 60px; }
 .brand { display: inline-flex; align-items: baseline; gap: 6px; font-weight: 700; font-size: 17px; letter-spacing: -0.01em; }
-.brand .home { display: inline-flex; align-items: center; gap: 10px; align-self: center; color: var(--text); text-decoration: none; }
+/* Text aligns on its baseline (so "by Robotic Jam" sits on the same line as "GistThis"); the icon is centred. */
+.brand .home { display: inline-flex; align-items: baseline; gap: 10px; color: var(--text); text-decoration: none; }
+.brand .home img { align-self: center; }
 .brand img { width: 30px; height: 30px; border-radius: 7px; display: block; }
 .brand .by { color: var(--faint); font-weight: 500; font-size: 13px; text-decoration: none; }
 .brand a.by:hover, .brand a.by:focus-visible { color: var(--text); text-decoration: underline; }
@@ -134,7 +136,8 @@ img { max-width: 100%; height: auto; }
 .chip b { color: var(--text); font-weight: 600; }
 
 /* ---------- hero ---------- */
-.hero { position: relative; overflow: hidden; padding: clamp(40px, 7vw, 88px) 0 24px; }
+/* Clip sideways only, so the phone's shadow can fade out below the hero instead of being cut off. */
+.hero { position: relative; overflow-x: clip; padding: clamp(40px, 7vw, 88px) 0 24px; }
 .hero .wrap { display: grid; grid-template-columns: 1.25fr .75fr; gap: 40px; align-items: center; }
 .hero-mark { display: flex; align-items: center; gap: 14px; }
 .hero-mark img { width: 64px; height: 64px; border-radius: 15px; box-shadow: 0 10px 30px #0005, 0 0 0 1px #ffffff14; }
