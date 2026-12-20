@@ -38,7 +38,7 @@
     <p class="eyebrow">Legal</p>
     <h1>Privacy Policy</h1>
     <p class="lede">GistThis has no accounts, no ads and no tracking. It knows you by an anonymous ID, keeps only what it needs to run your credits, and never learns which videos you gist.</p>
-    <p class="meta-line">Robotic Jam LLC · Effective December 16, 2026</p>
+    <p class="meta-line">Robotic Jam LLC · Effective December 19, 2026</p>
   </div>
 
   <div class="doc">
@@ -51,6 +51,7 @@
         <li><a href="#gist">Making a gist</a></li>
         <li><a href="#own-key">Your own API key</a></li>
         <li><a href="#youtube">YouTube and Safari</a></li>
+        <li><a href="#chrome">Chrome extension</a></li>
         <li><a href="#library">Your library and iCloud</a></li>
         <li><a href="#purchases">Purchases</a></li>
         <li><a href="#beta">Beta invite requests</a></li>
@@ -88,7 +89,7 @@
       </section>
 
       <h2 id="who">Who we are</h2>
-      <p>GistThis is made by Robotic Jam LLC, a small independent studio in Texas (&ldquo;we&rdquo;, &ldquo;us&rdquo;). This policy covers the GistThis apps for iPhone, iPad and Mac, their share and Safari extensions, and the GistThis server at api.gistthis.app. Questions go to <a href="mailto:info@roboticjam.com">info@roboticjam.com</a>.</p>
+      <p>GistThis is made by Robotic Jam LLC, a small independent studio in Texas (&ldquo;we&rdquo;, &ldquo;us&rdquo;). This policy covers the GistThis apps for iPhone, iPad and Mac, their share and Safari extensions, the GistThis Chrome extension, and the GistThis server at api.gistthis.app. Questions go to <a href="mailto:info@roboticjam.com">info@roboticjam.com</a>.</p>
 
       <h2 id="keep">What our server keeps</h2>
       <p>You never create an account. Instead, the app makes an <strong>anonymous ID</strong>: a one-way SHA-256 hash of the identifier iCloud gives this app for your iCloud account, so your credits follow you to your other devices. If iCloud is off, the app uses a random ID stored only on that device instead. We can&rsquo;t turn either back into your Apple Account, name or email.</p>
@@ -122,6 +123,14 @@
       <p>The app fetches a video&rsquo;s details, captions and top comments directly from YouTube on your device, much as a browser does when you open the video. YouTube receives those requests under <a href="https://policies.google.com/privacy" rel="noopener">Google&rsquo;s Privacy Policy</a>. Opening a timestamp or &ldquo;Open on YouTube&rdquo; takes you to YouTube.</p>
       <p>The optional Safari extension only acts when you use it: it passes the video link you choose to the app. Its <strong>Save to Watch Later</strong> feature uses your own YouTube sign-in inside Safari to add the video to your Watch Later list. It sends nothing to us, and we never see your YouTube account.</p>
 
+      <h2 id="chrome">Chrome extension</h2>
+      <p>The GistThis extension for Google Chrome (and other Chromium-based browsers on a Mac) shows gists in a panel next to YouTube videos. It works only with the GistThis app on the same Mac, and acts only when you click its button or choose &ldquo;Gist This&rdquo;:</p>
+      <ul>
+        <li>It sends the link of the video you chose, and any follow-up questions you type in the panel, to the <strong>GistThis app on your Mac</strong>, over a connection that stays inside your computer and is open only to browsers you&rsquo;ve allowed (GistThis ▸ Settings ▸ Browser Extensions). The app then makes the gist as described in <a href="#gist">Making a gist</a>.</li>
+        <li>It keeps, in Chrome&rsquo;s storage on your computer only: the key set up when you allowed Chrome, and the text of your recent gists (up to 50), so reopening the panel on a video doesn&rsquo;t use another credit. Removing the extension deletes them; &ldquo;Forget this Mac&rsquo;s pairing&rdquo; in its options removes the key.</li>
+        <li><strong>Save to Watch Later</strong> works as it does in Safari, using your own YouTube sign-in in Chrome.</li>
+      </ul>
+      <p>The extension sends nothing to us or to anyone else, contains no analytics, and doesn&rsquo;t look at other websites or your browsing history. On YouTube it uses only what it needs for the video you chose to gist. Its use of information received from Chrome&rsquo;s extension APIs adheres to the <a href="https://developer.chrome.com/docs/webstore/program-policies/user-data-faq" rel="noopener">Chrome Web Store User Data Policy</a>, including the Limited Use requirements.</p>
       <h2 id="library">Your library and iCloud</h2>
       <p>Gists you save, with their follow-up conversations, are stored on your device and synced between your devices through your <strong>private iCloud database</strong>, which we can&rsquo;t access. Unsaved gists are kept in memory only and disappear when the app quits. Deleting a gist in the app deletes it from your devices and iCloud.</p>
 
