@@ -38,7 +38,7 @@
     <p class="eyebrow">Legal</p>
     <h1>Privacy Policy</h1>
     <p class="lede">GistThis has no accounts, no ads and no tracking. It knows you by an anonymous ID, keeps only what it needs to run your credits, and never learns which videos you gist.</p>
-    <p class="meta-line">Robotic Jam LLC · Effective December 19, 2026</p>
+    <p class="meta-line">Robotic Jam LLC · Effective December 20, 2026</p>
   </div>
 
   <div class="doc">
@@ -136,6 +136,7 @@
 
       <h2 id="purchases">Purchases</h2>
       <p>Apple processes all payments. We never see your payment details, Apple Account or billing address. Apple sends us the transaction details listed above, along with an anonymous token derived from your app ID, so purchases are credited to the right balance.</p>
+      <p><strong>Refund requests.</strong> If you ask Apple for a refund, Apple may ask us how the purchase was used. We answer only if you&rsquo;ve turned on <strong>Settings ▸ Account ▸ Share Usage for Refund Requests</strong>, which is off unless you turn it on. When it&rsquo;s on, we tell Apple whether the purchase was delivered, what share of a credit pack&rsquo;s credits you&rsquo;ve used, and that the app includes free starter credits. Nothing else is shared, and Apple makes the refund decision. You can turn it off anytime, and Delete Server Data turns it off too. Apple&rsquo;s handling of that information is covered by <a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple&rsquo;s Privacy Policy</a>, and requests about it go to Apple at <a href="https://privacy.apple.com/" rel="noopener">privacy.apple.com</a>.</p>
 
       <h2 id="beta">Beta invite requests</h2>
       <p>If you request a beta invite on our website, we keep the email address you enter, when you asked and whether we&rsquo;ve invited you. We use it only to send a confirmation and your TestFlight invitation (Apple then handles the beta under its own terms). We don&rsquo;t link it to your use of the app, and it&rsquo;s never shared, sold or added to a mailing list. The form uses Cloudflare Turnstile to keep out bots. To withdraw your request and have your email deleted, reply to the confirmation or email <a href="mailto:info@roboticjam.com">info@roboticjam.com</a>; we delete requests once the beta ends.</p>
@@ -153,7 +154,7 @@
       <ul>
         <li><strong>Cloudflare</strong> hosts our server and its database, and checks beta requests for bots (Turnstile).</li>
         <li><strong>Anthropic</strong> provides the Claude models that write gists.</li>
-        <li><strong>Apple</strong> provides in-app purchases, iCloud sync and app integrity checks.</li>
+        <li><strong>Apple</strong> provides in-app purchases, iCloud sync and app integrity checks, and receives the refund information described under <a href="#purchases">Purchases</a> if you turn that on.</li>
         <li>An <strong>email delivery service</strong> sends us a daily operating summary of totals, which may include shortened anonymous IDs, and sends beta request confirmations.</li>
       </ul>
       <p>These providers may process data in the United States and other countries.</p>
@@ -163,9 +164,10 @@
         <li>Delete saved gists in the app at any time; deleting the app removes the gists stored on that device. Gists synced to iCloud stay in your iCloud account until you delete them in the app, and an Anthropic API key you added stays in the device&rsquo;s Keychain, so remove it in Settings first.</li>
         <li>Turn off iCloud for GistThis in Settings to stop library sync (your credits then stay on that device).</li>
         <li>Use your own API key to keep gist requests off our server entirely.</li>
-        <li>Delete your records on our server at any time in GistThis: <strong>Settings ▸ Delete Server Data</strong>. This erases your balance, including unused credits, your purchase records and your usage counts. We keep only a note that your free starter credits were already given, a balance below zero if a refund took back credits you&rsquo;d already used, and, if you subscribe to GistThis Plus, what&rsquo;s needed to keep it working (the subscription and this month&rsquo;s credits). Your device&rsquo;s App Attest key, if it has one (a public key Apple uses to vouch for the app) also stays, so the app keeps working.</li>
+        <li>Delete your records on our server at any time in GistThis: <strong>Settings ▸ Account ▸ Advanced ▸ Delete Server Data</strong>. This erases your balance, including unused credits, your purchase records and your usage counts. We keep only a note that your free starter credits were already given, a balance below zero if a refund took back credits you&rsquo;d already used, and, if you subscribe to GistThis Plus, what&rsquo;s needed to keep it working (the subscription and this month&rsquo;s credits). Your device&rsquo;s App Attest key, if it has one (a public key Apple uses to vouch for the app) also stays, so the app keeps working.</li>
+        <li>Turn <strong>Share Usage for Refund Requests</strong> on or off in <strong>Settings ▸ Account</strong>. While it&rsquo;s off, we don&rsquo;t answer Apple&rsquo;s refund questions about your purchases.</li>
       </ul>
-      <p>Depending on where you live, you may have rights to know, access, correct or delete personal information, and to appeal a decision we make about your request. The quickest way to delete your data is <strong>Settings ▸ Delete Server Data</strong> in the app. Questions or requests? Email <a href="mailto:info@roboticjam.com">info@roboticjam.com</a>. We won&rsquo;t treat you differently for using these rights.</p>
+      <p>Depending on where you live, you may have rights to know, access, correct or delete personal information, and to appeal a decision we make about your request. The quickest way to delete your data is <strong>Settings ▸ Account ▸ Advanced ▸ Delete Server Data</strong> in the app. Questions or requests? Email <a href="mailto:info@roboticjam.com">info@roboticjam.com</a>. We won&rsquo;t treat you differently for using these rights.</p>
 
       <h2 id="children">Children</h2>
       <p>GistThis isn&rsquo;t directed to children under 13. We don&rsquo;t ask anyone for their name, email or contact details. If a child under 13 contacts us, we&rsquo;ll use their message only to reply and then delete it.</p>
