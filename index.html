@@ -114,27 +114,28 @@ footer nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 2
 footer a { color: var(--muted); }
 footer a:hover { color: var(--text); }
 
-/* ---------- device frames (drawn in CSS) ---------- */
+/* ---------- device frames (drawn in CSS) ----------
+   The aspect ratio belongs on .screen, not the padded frame, or the screenshots get cropped. */
 .phone {
-    position: relative; width: 270px; max-width: 70vw; aspect-ratio: 1320 / 2868;
+    position: relative; width: 270px; max-width: 70vw;
     padding: 10px; border-radius: 46px;
     background: linear-gradient(145deg, #3a403d, #0c0e0d 40%, #1d211f);
     box-shadow: 0 0 0 1px #4a514d, 0 30px 80px #000c, 0 0 90px #1e873826;
 }
-.phone .screen { position: relative; width: 100%; height: 100%; border-radius: 37px; overflow: hidden; background: #fff; }
+.phone .screen { position: relative; width: 100%; aspect-ratio: 1320 / 2868; border-radius: 37px; overflow: hidden; background: #fff; }
 .phone::after {            /* Dynamic Island */
     content: ""; position: absolute; top: 20px; left: 50%; transform: translateX(-50%);
     width: 30%; height: 3.4%; border-radius: 999px; background: #000;
 }
 .phone.plain::after { display: none; }   /* older 16:9 shots: no island over the content */
 .watch {
-    position: relative; width: 170px; max-width: 42vw; aspect-ratio: 422 / 514;
+    position: relative; width: 170px; max-width: 42vw;
     margin: 56px 0;
     padding: 11px; border-radius: 44px;
     background: linear-gradient(145deg, #454b48, #0c0e0d 45%, #222725);
     box-shadow: 0 0 0 1px #4a514d, 0 24px 60px #000c, 0 0 70px #1e873826;
 }
-.watch .screen { position: relative; width: 100%; height: 100%; border-radius: 34px; overflow: hidden; background: #000; }
+.watch .screen { position: relative; width: 100%; aspect-ratio: 422 / 514; border-radius: 34px; overflow: hidden; background: #000; }
 .watch::before {           /* band, fading away above and below */
     content: ""; position: absolute; z-index: -1; left: 13%; right: 13%; top: -56px; bottom: -56px;
     border-radius: 14px;
