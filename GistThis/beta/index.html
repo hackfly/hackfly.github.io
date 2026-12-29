@@ -56,7 +56,7 @@
     </form>
     <div id="joined" class="done" role="status" hidden>
       <p class="mark" aria-hidden="true">&#10003;</p>
-      <h2>You&rsquo;re in</h2>
+      <h2>You&rsquo;re in!</h2>
       <p>If you don&rsquo;t have TestFlight yet, <a href="https://apps.apple.com/app/testflight/id899247664" rel="noopener">install it</a> first. Then open your link on the iPhone, iPad or Mac you want to use.</p>
       <p class="join"><a class="btn" id="joinLink" rel="noopener">Join on TestFlight</a></p>
       <p>We&rsquo;ve also emailed you the link, for your other devices. If you don&rsquo;t see it, check your spam folder.</p>
@@ -119,6 +119,54 @@
     go.textContent = 'Get the TestFlight link'; refresh();
     if (window.turnstile) { try { window.turnstile.reset(); } catch (_) {} }
   }
+  // One small toss of confetti from the card's top edge, falling off the screen; then it cleans up
+  // after itself. Skipped for people who ask their device for reduced motion.
+  function confetti(card) {
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    if (card.getBoundingClientRect().top < 90) window.scrollBy(0, card.getBoundingClientRect().top - 160);
+    var box = card.getBoundingClientRect(), W = innerWidth, H = innerHeight;
+    var scale = Math.min(window.devicePixelRatio || 1, 2);
+    var c = document.createElement('canvas'), g = c.getContext('2d');
+    if (!g) return;
+    c.width = W * scale; c.height = H * scale;
+    c.setAttribute('aria-hidden', 'true');
+    c.style.cssText = 'position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:50';
+    g.scale(scale, scale);
+    var COLORS = ['#f08537', '#e64400', '#6fc7d2', '#2f8f9d', '#f4c95d'];
+    var bits = [];
+    for (var i = 0; i < 48; i++) {
+      var across = Math.random();
+      bits.push({
+        x: box.left + across * box.width, y: box.top,
+        vx: (across - .5) * 220 + (Math.random() - .5) * 160, vy: -(220 + Math.random() * 300),
+        w: 5 + Math.random() * 4, h: 8 + Math.random() * 5,
+        a: Math.random() * 6.3, va: (Math.random() - .5) * 9, flip: Math.random() * 6.3,
+        delay: Math.random() * .18, color: COLORS[i % COLORS.length]
+      });
+    }
+    document.body.appendChild(c);
+    var start = null, last = 0;
+    requestAnimationFrame(function frame(now) {
+      if (start === null) start = last = now;
+      var t = (now - start) / 1000, dt = Math.min((now - last) / 1000, .05), left = 0;
+      last = now;
+      g.clearRect(0, 0, W, H);
+      bits.forEach(function (b) {
+        if (t < b.delay) { left++; return; }
+        b.vy = Math.min(b.vy + 620 * dt, 420);   // gravity, up to a fluttering fall
+        b.vx *= 1 - .8 * dt;
+        b.x += b.vx * dt; b.y += b.vy * dt; b.a += b.va * dt;
+        if (b.y > H + 20) return;
+        left++;
+        g.save();
+        g.translate(b.x, b.y); g.rotate(b.a); g.scale(1, Math.cos(b.flip + t * 7));
+        g.fillStyle = b.color;
+        g.fillRect(-b.w / 2, -b.h / 2, b.w, b.h);
+        g.restore();
+      });
+      if (left && t < 6) requestAnimationFrame(frame); else c.remove();
+    });
+  }
   form.addEventListener('submit', function (e) {
     e.preventDefault();
     err.hidden = true;
@@ -140,6 +188,7 @@
       var link = /^https:\/\/testflight\.apple\.com\/join\/\w+$/.test(d.link || '') ? d.link : null;
       if (link) document.getElementById('joinLink').href = link;
       document.getElementById(link ? 'joined' : 'done').hidden = false;
+      if (link) { try { confetti(document.querySelector('.beta-card')); } catch (_) {} }
     }).catch(function () {
       fail('Something went wrong sending your request. You can email us instead: <a href="mailto:info@roboticjam.com?subject=GistThis%20beta%20request">info@roboticjam.com</a>.');
     });
