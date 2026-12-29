@@ -529,10 +529,11 @@ td:first-child { color: var(--text); font-weight: 600; }
 .beta-card .btn:disabled { opacity: .5; cursor: default; transform: none; box-shadow: none; }
 .beta-card .formerr { margin: 14px 0 0; font-size: 14px; color: #e5484d; }
 .beta-card .formerr a { color: inherit; }
-.beta-card #done { text-align: center; padding: 6px 0; }
-.beta-card #done .mark { font-size: 40px; color: var(--accent); margin: 0 0 6px; }
-.beta-card #done h2 { margin: 0 0 8px; font-size: 22px; }
-.beta-card #done p { color: var(--muted); margin: 0; }
+.beta-card .done { text-align: center; padding: 6px 0; }
+.beta-card .done .mark { font-size: 40px; color: var(--accent); margin: 0 0 6px; }
+.beta-card .done h2 { margin: 0 0 8px; font-size: 22px; }
+.beta-card .done p { color: var(--muted); margin: 0; }
+.beta-card .done .join { margin: 20px 0; }
 .beta-card [hidden] { display: none !important; }
 .beta-card .hp { position: absolute; left: -9999px; width: 1px; height: 1px; }
 .beta-note { max-width: 480px; font-size: 13.5px; color: var(--muted); margin: 18px 0 60px; }

@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>GistThis Beta – Robotic Jam</title>
-<meta name="description" content="Ask to try the GistThis beta on iPhone, iPad or Mac. Leave your email and we&rsquo;ll send a TestFlight invitation when a spot opens.">
+<meta name="description" content="Try the GistThis beta on iPhone, iPad or Mac. Leave your email to get the TestFlight link.">
 <meta name="robots" content="noindex">
 <link rel="canonical" href="https://gistthis.app/beta/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Robotic Jam">
 <meta property="og:title" content="Join the GistThis beta">
-<meta property="og:description" content="Try GistThis on iPhone, iPad or Mac – ask for a TestFlight invitation.">
+<meta property="og:description" content="Try GistThis on iPhone, iPad or Mac with TestFlight.">
 <meta property="og:url" content="https://gistthis.app/beta/">
 <meta property="og:image" content="https://gistthis.app/img/og.png?v=2">
 <meta property="og:image:width" content="1200">
@@ -21,7 +21,7 @@
 <link rel="icon" type="image/svg+xml" href="/GistThis/img/icon.svg">
 <link rel="icon" type="image/png" href="/GistThis/img/favicon-64.png">
 <link rel="apple-touch-icon" href="/GistThis/img/apple-touch-icon.png">
-<link rel="stylesheet" href="/GistThis/gt.css?v=6">
+<link rel="stylesheet" href="/GistThis/gt.css?v=7">
 <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
 </head>
 <body>
@@ -40,28 +40,35 @@
 <main id="main" class="wrap">
   <div class="doc-hero beta-hero">
     <p class="eyebrow">Beta</p>
-    <h1>Request a beta invite</h1>
-    <p class="lede">Try GistThis before it reaches the App Store. Leave your email and we&rsquo;ll send an invitation through TestFlight, Apple&rsquo;s app for testing new apps, when a spot opens.</p>
+    <h1>Join the GistThis beta</h1>
+    <p class="lede">Try GistThis before it reaches the App Store. Leave your email to get the link for TestFlight, Apple&rsquo;s free app for testing new apps. You&rsquo;ll need iOS 26, iPadOS 26 or macOS 26, or later.</p>
   </div>
 
   <div class="beta-card">
     <form id="f" novalidate>
       <label class="field" for="email">Email</label>
       <input id="email" type="email" name="email" autocomplete="email" inputmode="email" required aria-describedby="emailHint">
-      <p class="hint" id="emailHint">Use the address you&rsquo;d like the TestFlight invitation sent to.</p>
+      <p class="hint" id="emailHint">We&rsquo;ll show your link here and email you a copy.</p>
       <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
       <div class="turnstile-slot"><div class="cf-turnstile" id="ts" data-theme="auto"></div></div>
-      <button class="btn" type="submit" id="go" disabled>Request invite</button>
+      <button class="btn" type="submit" id="go" disabled>Get the TestFlight link</button>
       <p class="formerr" id="formerr" role="alert" hidden></p>
     </form>
-    <div id="done" hidden>
+    <div id="joined" class="done" role="status" hidden>
+      <p class="mark" aria-hidden="true">&#10003;</p>
+      <h2>You&rsquo;re in</h2>
+      <p>If you don&rsquo;t have TestFlight yet, <a href="https://apps.apple.com/app/testflight/id899247664" rel="noopener">install it</a> first. Then open your link on the iPhone, iPad or Mac you want to use.</p>
+      <p class="join"><a class="btn" id="joinLink" rel="noopener">Join on TestFlight</a></p>
+      <p>We&rsquo;ve also emailed you the link, for your other devices. If you don&rsquo;t see it, check your spam folder.</p>
+    </div>
+    <div id="done" class="done" role="status" hidden>
       <p class="mark" aria-hidden="true">&#10003;</p>
       <h2>Request received</h2>
       <p>Check your inbox for a confirmation (if you don&rsquo;t see it, check your spam folder). We&rsquo;ll email your TestFlight invitation when a spot opens.</p>
     </div>
   </div>
 
-  <p class="beta-note">We use your email address only to send the beta invitation and this confirmation. It&rsquo;s never shared, sold or added to a mailing list. To withdraw your request, reply to the confirmation or email <a href="mailto:info@roboticjam.com">info@roboticjam.com</a>. See the <a href="/GistThis/en/privacy/#beta">Privacy Policy</a>.</p>
+  <p class="beta-note">We&rsquo;ll use your email only to send your TestFlight link and infrequent messages about the beta, such as when it ends. It&rsquo;s never shared or sold. To have it deleted, reply to our email or write to <a href="mailto:info@roboticjam.com">info@roboticjam.com</a>. See the <a href="/GistThis/en/privacy/#beta">Privacy Policy</a>.</p>
 </main>
 
 <footer class="site-foot">
@@ -109,7 +116,7 @@
   form.email.addEventListener('input', refresh);
   function fail(html) {
     err.innerHTML = html; err.hidden = false;
-    go.textContent = 'Request invite'; refresh();
+    go.textContent = 'Get the TestFlight link'; refresh();
     if (window.turnstile) { try { window.turnstile.reset(); } catch (_) {} }
   }
   form.addEventListener('submit', function (e) {
@@ -123,11 +130,16 @@
     fetch(API + '/v1/beta-signup', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ email: form.email.value.trim(), turnstileToken: token, website: form.website.value })
+      body: JSON.stringify({ email: form.email.value.trim(), turnstileToken: token, website: form.website.value, notices: true })
     }).then(function (r) {
       if (!r.ok) throw new Error('HTTP ' + r.status);
+      return r.json();
+    }).then(function (d) {
       form.hidden = true;
-      document.getElementById('done').hidden = false;
+      // No link: the public link is off, and the request waits for an invitation.
+      var link = /^https:\/\/testflight\.apple\.com\/join\/\w+$/.test(d.link || '') ? d.link : null;
+      if (link) document.getElementById('joinLink').href = link;
+      document.getElementById(link ? 'joined' : 'done').hidden = false;
     }).catch(function () {
       fail('Something went wrong sending your request. You can email us instead: <a href="mailto:info@roboticjam.com?subject=GistThis%20beta%20request">info@roboticjam.com</a>.');
     });
